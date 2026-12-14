@@ -9,4 +9,4 @@ Ingeniero de Sistemas enfocado en soporte técnico, automatización de procesos 
 
 ## Herramientas y tecnologías- **Soporte TI y Colaboración:** Microsoft 365, SharePoint, Windows, Gestión de 
 Tickets- **Automatización y Apps:** Power Apps, Power Automate, WordPress, HTML5, CSS3- **Datos y Seguridad:** SQL, Python, Ciberseguridad, Informática Forense
-## Contacto- LinkedIn: https://www.linkedin.com/in/[tu-usuario-personalizado]- Correo: wilmaragudel@gmail.com
+## Contacto-- LinkedIn: www.linkedin.com/in/wilmar-agudelo-gil-48624a1a3 -- Correo: wilmaragudel@gmail.com
